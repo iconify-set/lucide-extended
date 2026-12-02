@@ -1,0 +1,30 @@
+{
+    "prefix": "lucide-extended",
+    "name": "Lucide Extended",
+    "total": 3069,
+    "author": {
+        "name": "Applifted",
+        "url": "https://github.com/applifted/lucide-extended"
+    },
+    "license": {
+        "title": "ISC",
+        "spdx": "ISC",
+        "url": "https://github.com/applifted/lucide-extended/blob/main/LICENSE"
+    },
+    "samples": [
+        "circle-check-filled",
+        "award-duotone",
+        "house-filled",
+        "navigation-duotone",
+        "user-filled",
+        "mountain-duotone"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Precise Shapes",
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": false
+}
