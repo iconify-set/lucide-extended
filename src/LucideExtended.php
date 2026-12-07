@@ -226,11 +226,17 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:app-window-mac-plus-filled */
     case AppWindowMacPlusFilled = 'lucide-extended:app-window-mac-plus-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:app-window-mac-x-filled */
+    case AppWindowMacXFilled = 'lucide-extended:app-window-mac-x-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:app-window-minus-filled */
     case AppWindowMinusFilled = 'lucide-extended:app-window-minus-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:app-window-plus-filled */
     case AppWindowPlusFilled = 'lucide-extended:app-window-plus-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:app-window-x-filled */
+    case AppWindowXFilled = 'lucide-extended:app-window-x-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:apple-duotone */
     case AppleDuotone = 'lucide-extended:apple-duotone';
@@ -544,6 +550,18 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:barrel-filled */
     case BarrelFilled = 'lucide-extended:barrel-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:baseball-duotone */
+    case BaseballDuotone = 'lucide-extended:baseball-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:baseball-filled */
+    case BaseballFilled = 'lucide-extended:baseball-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:basketball-duotone */
+    case BasketballDuotone = 'lucide-extended:basketball-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:basketball-filled */
+    case BasketballFilled = 'lucide-extended:basketball-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bath-duotone */
     case BathDuotone = 'lucide-extended:bath-duotone';
 
@@ -585,6 +603,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:battery-warning-filled */
     case BatteryWarningFilled = 'lucide-extended:battery-warning-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:beach-ball-duotone */
+    case BeachBallDuotone = 'lucide-extended:beach-ball-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:beach-ball-filled */
+    case BeachBallFilled = 'lucide-extended:beach-ball-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:beaker-duotone */
     case BeakerDuotone = 'lucide-extended:beaker-duotone';
@@ -1006,6 +1030,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bowl-chopsticks-filled */
     case BowlChopsticksFilled = 'lucide-extended:bowl-chopsticks-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bowling-duotone */
+    case BowlingDuotone = 'lucide-extended:bowling-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bowling-filled */
+    case BowlingFilled = 'lucide-extended:bowling-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:box-duotone */
     case BoxDuotone = 'lucide-extended:box-duotone';
 
@@ -1152,6 +1182,15 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bug-play-filled */
     case BugPlayFilled = 'lucide-extended:bug-play-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bug-stop-duotone */
+    case BugStopDuotone = 'lucide-extended:bug-stop-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bug-stop-filled */
+    case BugStopFilled = 'lucide-extended:bug-stop-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:bug-x-filled */
+    case BugXFilled = 'lucide-extended:bug-x-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:building-complex-duotone */
     case BuildingComplexDuotone = 'lucide-extended:building-complex-duotone';
@@ -1995,6 +2034,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:circle-letter-z-filled */
     case CircleLetterZFilled = 'lucide-extended:circle-letter-z-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:circle-list-duotone */
+    case CircleListDuotone = 'lucide-extended:circle-list-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:circle-list-filled */
+    case CircleListFilled = 'lucide-extended:circle-list-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:circle-minus-duotone */
     case CircleMinusDuotone = 'lucide-extended:circle-minus-duotone';
@@ -2853,6 +2898,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:disc-filled */
     case DiscFilled = 'lucide-extended:disc-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:display-port-duotone */
+    case DisplayPortDuotone = 'lucide-extended:display-port-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:display-port-filled */
+    case DisplayPortFilled = 'lucide-extended:display-port-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:dock-duotone */
     case DockDuotone = 'lucide-extended:dock-duotone';
@@ -3820,6 +3871,18 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:folders-filled */
     case FoldersFilled = 'lucide-extended:folders-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:football-duotone */
+    case FootballDuotone = 'lucide-extended:football-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:football-filled */
+    case FootballFilled = 'lucide-extended:football-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:football-helmet-duotone */
+    case FootballHelmetDuotone = 'lucide-extended:football-helmet-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:football-helmet-filled */
+    case FootballHelmetFilled = 'lucide-extended:football-helmet-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:footprints-duotone */
     case FootprintsDuotone = 'lucide-extended:footprints-duotone';
 
@@ -4129,6 +4192,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:goal-filled */
     case GoalFilled = 'lucide-extended:goal-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:golf-ball-duotone */
+    case GolfBallDuotone = 'lucide-extended:golf-ball-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:golf-ball-filled */
+    case GolfBallFilled = 'lucide-extended:golf-ball-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:gpu-duotone */
     case GpuDuotone = 'lucide-extended:gpu-duotone';
 
@@ -4302,6 +4371,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:handbag-filled */
     case HandbagFilled = 'lucide-extended:handbag-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:hands-folded-duotone */
+    case HandsFoldedDuotone = 'lucide-extended:hands-folded-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:hands-folded-filled */
+    case HandsFoldedFilled = 'lucide-extended:hands-folded-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:handshake-duotone */
     case HandshakeDuotone = 'lucide-extended:handshake-duotone';
@@ -4507,6 +4582,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-plug-filled */
     case HousePlugFilled = 'lucide-extended:house-plug-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-plus-center-duotone */
+    case HousePlusCenterDuotone = 'lucide-extended:house-plus-center-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-plus-center-filled */
+    case HousePlusCenterFilled = 'lucide-extended:house-plus-center-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-plus-filled */
     case HousePlusFilled = 'lucide-extended:house-plus-filled';
 
@@ -4533,6 +4614,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:ice-cream-cone-filled */
     case IceCreamConeFilled = 'lucide-extended:ice-cream-cone-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:ice-skate-duotone */
+    case IceSkateDuotone = 'lucide-extended:ice-skate-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:ice-skate-filled */
+    case IceSkateFilled = 'lucide-extended:ice-skate-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:id-card-duotone */
     case IdCardDuotone = 'lucide-extended:id-card-duotone';
@@ -5797,6 +5884,15 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:navigation-off-filled */
     case NavigationOffFilled = 'lucide-extended:navigation-off-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:navigation-vertical-duotone */
+    case NavigationVerticalDuotone = 'lucide-extended:navigation-vertical-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:navigation-vertical-filled */
+    case NavigationVerticalFilled = 'lucide-extended:navigation-vertical-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:navigation-vertical-off-filled */
+    case NavigationVerticalOffFilled = 'lucide-extended:navigation-vertical-off-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:network-duotone */
     case NetworkDuotone = 'lucide-extended:network-duotone';
 
@@ -6244,6 +6340,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:perfume-bottle-filled */
     case PerfumeBottleFilled = 'lucide-extended:perfume-bottle-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:person-cycling-duotone */
+    case PersonCyclingDuotone = 'lucide-extended:person-cycling-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:person-cycling-filled */
+    case PersonCyclingFilled = 'lucide-extended:person-cycling-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:phone-call-duotone */
     case PhoneCallDuotone = 'lucide-extended:phone-call-duotone';
 
@@ -6675,6 +6777,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:rectangle-landscape-play-filled */
     case RectangleLandscapePlayFilled = 'lucide-extended:rectangle-landscape-play-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:rectangle-vertical-arrow-down-duotone */
+    case RectangleVerticalArrowDownDuotone = 'lucide-extended:rectangle-vertical-arrow-down-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:rectangle-vertical-arrow-down-filled */
+    case RectangleVerticalArrowDownFilled = 'lucide-extended:rectangle-vertical-arrow-down-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:rectangle-vertical-duotone */
     case RectangleVerticalDuotone = 'lucide-extended:rectangle-vertical-duotone';
@@ -7270,6 +7378,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:shrub-filled */
     case ShrubFilled = 'lucide-extended:shrub-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:shuttlecock-duotone */
+    case ShuttlecockDuotone = 'lucide-extended:shuttlecock-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:shuttlecock-filled */
+    case ShuttlecockFilled = 'lucide-extended:shuttlecock-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:signpost-big-duotone */
     case SignpostBigDuotone = 'lucide-extended:signpost-big-duotone';
 
@@ -7855,6 +7969,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:square-library-filled */
     case SquareLibraryFilled = 'lucide-extended:square-library-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:square-list-duotone */
+    case SquareListDuotone = 'lucide-extended:square-list-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:square-list-filled */
+    case SquareListFilled = 'lucide-extended:square-list-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:square-m-duotone */
     case SquareMDuotone = 'lucide-extended:square-m-duotone';
 
@@ -8407,6 +8527,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:table-rows-split-filled */
     case TableRowsSplitFilled = 'lucide-extended:table-rows-split-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:table-tennis-duotone */
+    case TableTennisDuotone = 'lucide-extended:table-tennis-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:table-tennis-filled */
+    case TableTennisFilled = 'lucide-extended:table-tennis-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:tablet-duotone */
     case TabletDuotone = 'lucide-extended:tablet-duotone';
 
@@ -8457,6 +8583,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:telescope-filled */
     case TelescopeFilled = 'lucide-extended:telescope-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:tennis-ball-duotone */
+    case TennisBallDuotone = 'lucide-extended:tennis-ball-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:tennis-ball-filled */
+    case TennisBallFilled = 'lucide-extended:tennis-ball-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:tent-duotone */
     case TentDuotone = 'lucide-extended:tent-duotone';
@@ -9036,6 +9168,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:user-round-star-filled */
     case UserRoundStarFilled = 'lucide-extended:user-round-star-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:user-round-stethoscope-duotone */
+    case UserRoundStethoscopeDuotone = 'lucide-extended:user-round-stethoscope-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:user-round-stethoscope-filled */
+    case UserRoundStethoscopeFilled = 'lucide-extended:user-round-stethoscope-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:user-round-x-duotone */
     case UserRoundXDuotone = 'lucide-extended:user-round-x-duotone';
