@@ -1372,6 +1372,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:calendar-range-filled */
     case CalendarRangeFilled = 'lucide-extended:calendar-range-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:calendar-rss-duotone */
+    case CalendarRssDuotone = 'lucide-extended:calendar-rss-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:calendar-rss-filled */
+    case CalendarRssFilled = 'lucide-extended:calendar-rss-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:calendar-search-duotone */
     case CalendarSearchDuotone = 'lucide-extended:calendar-search-duotone';
 
@@ -1398,6 +1404,15 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:calendars-filled */
     case CalendarsFilled = 'lucide-extended:calendars-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:camcorder-duotone */
+    case CamcorderDuotone = 'lucide-extended:camcorder-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:camcorder-filled */
+    case CamcorderFilled = 'lucide-extended:camcorder-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:camcorder-off-filled */
+    case CamcorderOffFilled = 'lucide-extended:camcorder-off-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:camera-duotone */
     case CameraDuotone = 'lucide-extended:camera-duotone';
@@ -4564,6 +4579,12 @@ enum LucideExtended: string
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-cog-filled */
     case HouseCogFilled = 'lucide-extended:house-cog-filled';
 
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-crack-ground-duotone */
+    case HouseCrackGroundDuotone = 'lucide-extended:house-crack-ground-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-crack-ground-filled */
+    case HouseCrackGroundFilled = 'lucide-extended:house-crack-ground-filled';
+
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:house-duotone */
     case HouseDuotone = 'lucide-extended:house-duotone';
 
@@ -4641,6 +4662,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:image-duotone */
     case ImageDuotone = 'lucide-extended:image-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:image-exclamation-point-duotone */
+    case ImageExclamationPointDuotone = 'lucide-extended:image-exclamation-point-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:image-exclamation-point-filled */
+    case ImageExclamationPointFilled = 'lucide-extended:image-exclamation-point-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:image-filled */
     case ImageFilled = 'lucide-extended:image-filled';
@@ -9321,6 +9348,12 @@ enum LucideExtended: string
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:voicemail-filled */
     case VoicemailFilled = 'lucide-extended:voicemail-filled';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:volcano-duotone */
+    case VolcanoDuotone = 'lucide-extended:volcano-duotone';
+
+    /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:volcano-filled */
+    case VolcanoFilled = 'lucide-extended:volcano-filled';
 
     /** @see https://icones.js.org/collection/lucide-extended?icon=lucide-extended:volleyball-duotone */
     case VolleyballDuotone = 'lucide-extended:volleyball-duotone';

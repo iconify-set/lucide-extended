@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `lucide-extended` |
-| Icons | 3,108 |
+| Icons | 3,119 |
 | Deprecated icons | 1 (hidden by Iconify, still rendered) |
 | Author | [Applifted](https://github.com/applifted/lucide-extended) |
 | License | [ISC](https://github.com/applifted/lucide-extended/blob/main/LICENSE) (`ISC`) |
